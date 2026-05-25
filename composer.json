@@ -1,0 +1,29 @@
+{
+    "name": "test-task/wp-draft-creator",
+    "description": "CLI script that creates a draft post on a WordPress site via the REST API.",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "ext-mbstring": "*",
+        "guzzlehttp/guzzle": "^7.8"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "WpDraft\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "WpDraft\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "scripts": {
+        "test": "phpunit"
+    }
+}
